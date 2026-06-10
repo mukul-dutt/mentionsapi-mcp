@@ -1,0 +1,61 @@
+{
+  "name": "@mentionsapi/mcp",
+  "version": "0.3.0",
+  "mcpName": "io.github.nikhonit/mentionsapi-mcp",
+  "private": false,
+  "description": "MCP server for MentionsAPI — brand visibility across every AI search surface (ChatGPT, Claude, Gemini, Perplexity, AI Overview, AI Mode, Bing Copilot). For Claude Code, Cursor, Windsurf, ChatGPT Plus.",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "mentionsapi-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "homepage": "https://mentionsapi.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nikhonit/mentionsapi-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nikhonit/mentionsapi-mcp/issues"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.23.0",
+    "zod-to-json-schema": "^3.23.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=20.10.0"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "server.json"
+  ],
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "mentionsapi",
+    "brand-monitoring",
+    "ai-visibility",
+    "geo",
+    "generative-engine-optimization",
+    "seo",
+    "chatgpt",
+    "claude",
+    "gemini",
+    "perplexity"
+  ]
+}

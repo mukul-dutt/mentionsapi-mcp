@@ -1,0 +1,43 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.nikhonit/mentionsapi-mcp",
+  "description": "Brand visibility across every AI search surface — ChatGPT, Claude, Gemini, Perplexity, AI Overviews, AI Mode, Bing Copilot. Check mentions, ranks, citations.",
+  "status": "active",
+  "repository": {
+    "url": "https://github.com/nikhonit/mentionsapi-mcp",
+    "source": "github"
+  },
+  "version": "0.3.0",
+  "websiteUrl": "https://mentionsapi.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mentionsapi.com/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@mentionsapi/mcp",
+      "version": "0.3.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "MENTIONSAPI_KEY",
+          "description": "MentionsAPI API key (lvk_live_...). Sign up free at https://mentionsapi.com/signup — $1 credit, no card required.",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "MENTIONSAPI_URL",
+          "description": "API base URL override.",
+          "isRequired": false,
+          "default": "https://api.mentionsapi.com"
+        }
+      ]
+    }
+  ]
+}
