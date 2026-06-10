@@ -80,24 +80,46 @@ server.setRequestHandler(ListToolsRequestSchema, async () => ({
   tools: [
     {
       name: 'mentions_check',
+      annotations: {
+        title: 'Check brand mentions in AI answers',
+        readOnlyHint: true,
+        openWorldHint: true,
+      },
       description:
         'Check whether a brand is mentioned across AI search surfaces. 8 shippable modes: mode:quick ($0.39 fresh, $0.02 on cache hits) queries 4 LLM engines in parallel; mode:perplexity_live ($0.25), mode:chatgpt_live ($0.10), mode:gemini_live ($0.10), mode:ai_overview ($0.05), mode:ai_mode ($0.10), mode:bing_copilot ($0.05) each hit one live UI surface for ground-truth citations + fan-out queries; mode:all_live ($0.50) bundles all 6 live surfaces in one call. Returns mentions, ranks, citations, fan-out queries, and brand entities per surface.',
       inputSchema: zodToJsonSchema(CheckArgsSchema),
     },
     {
       name: 'mentions_watch',
+      annotations: {
+        title: 'Create a brand mention monitor',
+        readOnlyHint: false,
+        destructiveHint: false,
+        idempotentHint: false,
+        openWorldHint: true,
+      },
       description:
         'Set up a persistent monitor that webhooks you when brand mentions, ranks, or citations change.',
       inputSchema: zodToJsonSchema(WatchArgsSchema),
     },
     {
       name: 'mentions_discover',
+      annotations: {
+        title: 'Discover queries to track for a brand',
+        readOnlyHint: true,
+        openWorldHint: true,
+      },
       description:
         'Suggest queries to track for a given brand. Returns ~50 candidate queries spanning informational, commercial, and comparison intents.',
       inputSchema: zodToJsonSchema(DiscoverArgsSchema),
     },
     {
       name: 'mentions_compare',
+      annotations: {
+        title: 'Compare two brands or queries',
+        readOnlyHint: true,
+        openWorldHint: true,
+      },
       description:
         'Compute the delta between two queries OR two brands. Useful for competitor analysis.',
       inputSchema: zodToJsonSchema(CompareArgsSchema),
