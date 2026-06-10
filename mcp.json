@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mentionsapi": {
+      "command": "npx",
+      "args": ["-y", "@mentionsapi/mcp@latest"],
+      "env": {
+        "MENTIONSAPI_KEY": "lvk_live_..."
+      }
+    },
+    "mentionsapi-remote": {
+      "url": "https://api.mentionsapi.com/mcp"
+    }
+  }
+}
