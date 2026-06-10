@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.nikhonit/mentionsapi-mcp",
+  "name": "io.github.mukul-dutt/mentionsapi-mcp",
   "description": "Brand visibility across every AI search surface — ChatGPT, Claude, Gemini, Perplexity, AI Overviews, AI Mode, Bing Copilot. Check mentions, ranks, citations.",
   "status": "active",
   "repository": {
-    "url": "https://github.com/nikhonit/mentionsapi-mcp",
+    "url": "https://github.com/mukul-dutt/mentionsapi-mcp",
     "source": "github"
   },
   "version": "0.3.0",

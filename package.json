@@ -1,7 +1,7 @@
 {
   "name": "@mentionsapi/mcp",
   "version": "0.3.0",
-  "mcpName": "io.github.nikhonit/mentionsapi-mcp",
+  "mcpName": "io.github.mukul-dutt/mentionsapi-mcp",
   "private": false,
   "description": "MCP server for MentionsAPI — brand visibility across every AI search surface (ChatGPT, Claude, Gemini, Perplexity, AI Overview, AI Mode, Bing Copilot). For Claude Code, Cursor, Windsurf, ChatGPT Plus.",
   "license": "MIT",
@@ -20,10 +20,10 @@
   "homepage": "https://mentionsapi.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/nikhonit/mentionsapi-mcp.git"
+    "url": "https://github.com/mukul-dutt/mentionsapi-mcp.git"
   },
   "bugs": {
-    "url": "https://github.com/nikhonit/mentionsapi-mcp/issues"
+    "url": "https://github.com/mukul-dutt/mentionsapi-mcp/issues"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.4",
